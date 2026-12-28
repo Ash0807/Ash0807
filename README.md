@@ -23,7 +23,7 @@
 
 
 ## Working as a Senior Technical Trainer !!
-<a href="https://app.daily.dev/legendinwarrior"><img src="https://api.daily.dev/devcards/v2/kTYvopmtUkQexdmvP8c3j.png?type=default&r=utx"  width="270" align="right" alt="Ashish Mishra's Dev Card"/></a>
+<a href="https://daily.dev/legendinwarrior"><img src="https://api.daily.dev/devcards/v2/kTYvopmtUkQexdmvP8c3j.png?type=default&r=vtk" width="270" align="right" alt="Ashish Mishra's Dev Card"/></a>
 - 🌱 I’m delivering sessions in different languages along with DSA
   
 - 🔭 I’m currently working on Frontend/backend Projects & AI Tools
@@ -58,6 +58,10 @@
   <a href="https://www.codechef.com/users/ashish_826">
  <img align="left" src="https://img.shields.io/badge/Codechef-%23B92B27.svg?&style=for-the-badge&logo=Codechef&logoColor=white" />
  </a>
+
+ <a href="https://leetcode.com/u/Ashwarrior0807/">
+ <img align="left" src="https://img.shields.io/badge/LeetCode-white?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
  <a href="https://www.codingninjas.com/studio/profile/AshWarrior0801">
  <img align="left" src="https://img.shields.io/badge/Coding%20Ninjas-DD6620.svg?style=for-the-badge&logo=Coding-Ninjas&logoColor=white" />
