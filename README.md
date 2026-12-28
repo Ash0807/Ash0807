@@ -30,7 +30,7 @@
 
 - 👯 I’m hoping to collaborate on more `Open-source Projects`.
 
-- ✌️ I have been contributed at [SWOC'24](https://hack2skill.com/dashboard/) and [GIRLSCRIPT](https://www.linkedin.com/posts/ashish-mishra-legend_helloconnections-girlscriptsummerofcode-contributor-share-7108892837168988160-9Tqc/)
+- ✌️ I have been contributed at [SWOC](https://hack2skill.com/dashboard/) and [GIRLSCRIPT](https://www.linkedin.com/posts/ashish-mishra-legend_helloconnections-girlscriptsummerofcode-contributor-share-7108892837168988160-9Tqc/)
 
 - 💬 Ask me about anything, Except The meaning of life :sweat_smile:
 
