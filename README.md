@@ -93,20 +93,15 @@
 ![AI Tools](https://img.shields.io/badge/AI_Tools-%237C3AED.svg?style=for-the-badge&logo=openai&logoColor=white)
 <br>
 
-## 📊Github Summary: 
+## 📊 GitHub Summary
+
 <div id="github_stats" align="center">
- 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Ash0807&theme=highcontrast&hide_border=false)<br/>
-
-<a href="#Ash0807-title">
-<img width="50%" src="https://github-readme-stats.vercel.app/api?username=Ash0807&show_icons=true&title_color=18d26e&icon_color=18d26e&text_color=ffffff&bg_color=040404&border_color=18d26e" alt="Ash0807" align="left" />
-</a>
-
-<a href="#Ash0807-title">
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ash0807&title_color=18d26e&text_color=ffffff&bg_color=040404&langs_count=8&layout=compact&border_color=18d26e" alt="Ash0807" align="right" />
-</a>
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ash0807&theme=highcontrast&hide_border=false" alt="Ash0807 Streak Stats" />
+  <br /><br />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ash0807&theme=radical" alt="Ash0807 Stats" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ash0807&theme=radical" alt="Ash0807 Top Langs" />
 </div>
-<p align = "center">
-  <img width = "100%" height ="300" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ash0807&theme=radical" /></a>
+<br />
+<p align="center">
+  <img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ash0807&theme=radical" alt="Ash0807 Profile Details" />
 </p>
