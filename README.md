@@ -1,6 +1,6 @@
  <h1 align="center">Hi 👋, I'm Ashish Mishra  💻👨‍💻</h1>
 <h3 align="center">I am passionate Tech Educator and Open Source Contributor</h3>
-<h3 align="center">Technical Trainer - ITS Engineering College </h3>
+<h3 align="center"> Corporate Technical Trainer </h3>
 
 
 
@@ -22,17 +22,15 @@
 ![](https://github.com/halfrost/halfrost/blob/master/icons/header_1.png)
 
 
-## Working as a Technical Trainer!!
+## Working as a Senior Technical Trainer !!
 <a href="https://app.daily.dev/legendinwarrior"><img src="https://api.daily.dev/devcards/v2/kTYvopmtUkQexdmvP8c3j.png?type=default&r=utx"  width="270" align="right" alt="Ashish Mishra's Dev Card"/></a>
 - 🌱 I’m delivering sessions in different languages along with DSA
   
-- 🔭 I’m currently working on Frontend Projects & Tools
+- 🔭 I’m currently working on Frontend/backend Projects & AI Tools
 
 - 👯 I’m hoping to collaborate on more `Open-source Projects`.
 
-- ✌️ I have been contributed at [SWOC'24](https://hack2skill.com/dashboard/)
-
-- 🌱 I’m currently mastering `React` and `MongoDB`.
+- ✌️ I have been contributed at [SWOC'24](https://hack2skill.com/dashboard/) and [GIRLSCRIPT](https://www.linkedin.com/posts/ashish-mishra-legend_helloconnections-girlscriptsummerofcode-contributor-share-7108892837168988160-9Tqc/)
 
 - 💬 Ask me about anything, Except The meaning of life :sweat_smile:
 
@@ -42,7 +40,7 @@
   
 - 📫 How to reach me ashishmishrapk@gmail.com
   
-- 📑 Know about my experiences [click here](https://drive.google.com/file/d/1iMhIm-jY4sIcSc7fxy_Vu3ZizDiZD87Y/view?usp=drive_link) <br>
+- 📑 Know about my experiences [click here](https://drive.google.com/file/d/1z9TDdMteoYlt_61pQgOXR39f96LgAZbo/view?usp=drive_link) <br>
 
 
 ## Connect with me:
