@@ -67,7 +67,7 @@
  <img align="left" src="https://img.shields.io/badge/Coding%20Ninjas-DD6620.svg?style=for-the-badge&logo=Coding-Ninjas&logoColor=white" />
  </a>
  
-<a href="https://auth.geeksforgeeks.org/user/legendinfamous111">
+<a href="https://www.geeksforgeeks.org/profile/legendinfamous111?tab=activity">
  <img align="left" src="https://img.shields.io/badge/GeeksforGeeks-gray?style=for-the-badge&logo=geeksforgeeks&logoColor=35914c" />
  </a>
 <br>
