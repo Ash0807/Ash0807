@@ -23,7 +23,7 @@
 
 
 ## Working as a Senior Technical Trainer !!
-<a href="https://daily.dev/legendinwarrior"><img src="https://api.daily.dev/devcards/v2/kTYvopmtUkQexdmvP8c3j.png?type=default&r=vtk" width="270" align="right" alt="Ashish Mishra's Dev Card"/></a>
+<a href="https://daily.dev/legendinwarrior"><img src="https://api.daily.dev/devcards/v2/kTYvopmtUkQexdmvP8c3j.png?type=default&r=vtk" width="255" align="right" alt="Ashish Mishra's Dev Card"/></a>
 - 🌱 I’m delivering sessions in different languages along with DSA
   
 - 🔭 I’m currently working on Frontend/backend Projects & AI Tools
